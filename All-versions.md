@@ -1,4 +1,3 @@
-# Versions
 
 Here is a description of all versions Basic, Alpha Versions
 
