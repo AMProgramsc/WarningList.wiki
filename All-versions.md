@@ -87,12 +87,6 @@ WarningList 0.4.8 Basic id-11062021
 -----------------------------------
 * Updated Interface 
 -----------------------------------
-WarningList 0.4.9 Basic id-18062021(actual version)
------------------------------------
-* Added - Set color for font and window
-* Updated - Russian version
-* Note - Last Basic version
------------------------------------
 WarningList 0.4.9 Basic id-18062021
 -----------------------------------
 * Added - Set color for font and window
