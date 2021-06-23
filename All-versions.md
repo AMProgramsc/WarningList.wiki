@@ -93,3 +93,13 @@ WarningList 0.4.9 Basic id-18062021(actual version)
 * Updated - Russian version
 * Note - Last Basic version
 -----------------------------------
+WarningList 0.4.9 Basic id-18062021
+-----------------------------------
+* Added - Set color for font and window
+* Updated - Russian version
+* Note - Last Basic version
+-----------------------------------
+WarningList 0.5 Alpha id-02052021(actual version)
+-----------------------------------
+* Main functions WarningList
+-----------------------------------
