@@ -93,7 +93,11 @@ WarningList 0.4.9 Basic id-18062021
 * Updated - Russian version
 * Note - Last Basic version
 -----------------------------------
-WarningList 0.5 Alpha id-02052021(actual version)
+WarningList 0.5 Alpha id-02052021
 -----------------------------------
 * Main functions WarningList
+-----------------------------------
+WarningList 0.5.1 Alpha id-07052021(actual version)
+-----------------------------------
+* Minor changes in interface
 -----------------------------------
