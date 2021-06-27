@@ -101,7 +101,11 @@ WarningList 0.5.1 Alpha id-07052021
 -----------------------------------
 * Minor changes in interface
 -----------------------------------
-WarningList 0.5.2 Alpha id-09052021(actual version)
+WarningList 0.5.2 Alpha id-09052021
 -----------------------------------
 * Added two functions from console version 0.2 Basic
+-----------------------------------
+WarningList 0.5.3 Alpha id-12052021(actual version)
+-----------------------------------
+* Added user input from the console version 0.2 Basic
 -----------------------------------
