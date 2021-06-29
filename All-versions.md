@@ -105,7 +105,11 @@ WarningList 0.5.2 Alpha id-09052021
 -----------------------------------
 * Added two functions from console version 0.2 Basic
 -----------------------------------
-WarningList 0.5.3 Alpha id-12052021(actual version)
+WarningList 0.5.3 Alpha id-12052021
 -----------------------------------
 * Added user input from the console version 0.2 Basic
+-----------------------------------
+WarningList 0.5.4 Alpha id-13052021(actual version)
+-----------------------------------
+* Added two more functions from console version 0.2 Basic
 -----------------------------------
