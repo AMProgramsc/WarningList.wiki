@@ -113,8 +113,12 @@ WarningList 0.5.4 Alpha id-13052021
 -----------------------------------
 * Added two more functions from console version 0.2 Basic
 -----------------------------------
-WarningList 0.5.5 Alpha id-15052021(actual version)
+WarningList 0.5.5 Alpha id-15052021
 -----------------------------------
 * Changed the order of building the logic of the program on the principle of the console version
 * Added functions from the version 0.4 Basic (Data)
+-----------------------------------
+WarningList 0.5.6 Alpha id-16052021(actual version)
+-----------------------------------
+* Added functions from the version 0.4 Basic (Data) - Added and Delete elements
 -----------------------------------
