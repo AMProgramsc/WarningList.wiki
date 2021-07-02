@@ -122,3 +122,7 @@ WarningList 0.5.6 Alpha id-16052021(actual version)
 -----------------------------------
 * Added functions from the version 0.4 Basic (Data) - Added and Delete elements
 -----------------------------------
+WarningList 0.5.7 Alpha id-18052021(actual version)
+-----------------------------------
+* Added the ability to change the grade in case of an error
+-----------------------------------
