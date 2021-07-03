@@ -1,6 +1,11 @@
 
 Here is a description of all versions Basic, Alpha Versions
 
+# Basic versions
+* 0.1(Primary)
+* 0.2(Advanced)
+* 0.3(Language)
+* 0.4(Data)
 ----------------------------------
 WarningList 0.1.0 Basic id-26102020
 ----------------------------------
@@ -92,6 +97,11 @@ WarningList 0.4.9 Basic id-18062021
 * Added - Set color for font and window
 * Updated - Russian version
 * Note - Last Basic version
+-----------------------------------
+# Alpha Versions
+* 0.5(Restructed)
+* 0.6(Interface)
+* 0.7-0.7.4(Extended)
 -----------------------------------
 WarningList 0.5 Alpha id-02052021
 -----------------------------------
