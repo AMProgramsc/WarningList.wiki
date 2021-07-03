@@ -118,11 +118,16 @@ WarningList 0.5.5 Alpha id-15052021
 * Changed the order of building the logic of the program on the principle of the console version
 * Added functions from the version 0.4 Basic (Data)
 -----------------------------------
-WarningList 0.5.6 Alpha id-16052021(actual version)
+WarningList 0.5.6 Alpha id-16052021
 -----------------------------------
 * Added functions from the version 0.4 Basic (Data) - Added and Delete elements
 -----------------------------------
-WarningList 0.5.7 Alpha id-18052021(actual version)
+WarningList 0.5.7 Alpha id-18052021
 -----------------------------------
 * Added the ability to change the grade in case of an error
+-----------------------------------
+WarningList 0.5.8 Alpha id-21052021(actual version)
+-----------------------------------
+* Creation of stubs for version 0.6 Alpha (Interface) 
+* Fixed bug with incorrect closing of windows
 -----------------------------------
