@@ -136,8 +136,14 @@ WarningList 0.5.7 Alpha id-18052021
 -----------------------------------
 * Added the ability to change the grade in case of an error
 -----------------------------------
-WarningList 0.5.8 Alpha id-21052021(actual version)
+WarningList 0.5.8 Alpha id-21052021
 -----------------------------------
 * Creation of stubs for version 0.6 Alpha (Interface) 
 * Fixed bug with incorrect closing of windows
 -----------------------------------
+WarningList 0.5.9 Alpha id-22052021(actual version)
+-----------------------------------
+* Minor bug fixes
+* Project blanks
+-----------------------------------
+
