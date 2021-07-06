@@ -141,9 +141,13 @@ WarningList 0.5.8 Alpha id-21052021
 * Creation of stubs for version 0.6 Alpha (Interface) 
 * Fixed bug with incorrect closing of windows
 -----------------------------------
-WarningList 0.5.9 Alpha id-22052021(actual version)
+WarningList 0.5.9 Alpha id-22052021
 -----------------------------------
 * Minor bug fixes
 * Project blanks
 -----------------------------------
-
+WarningList 0.6 Alpha id-26052021(actual version)
+-----------------------------------
+* Update - The interface of some windows has been updated
+* Update - Now the input of the first and last name is carried out using the dialog boxes
+-----------------------------------
