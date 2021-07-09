@@ -151,8 +151,12 @@ WarningList 0.6 Alpha id-26052021
 * Update - The interface of some windows has been updated
 * Update - Now the input of the first and last name is carried out using the dialog boxes
 -----------------------------------
-WarningList 0.6.1 Alpha id-29052021(actual version)
+WarningList 0.6.1 Alpha id-29052021
 -----------------------------------
 * Update - The loading screen has undergone some changes
 * Added - now you can set the background color, as well as change the font color.
+-----------------------------------
+WarningList 0.6.2 Alpha id-31052021(actual version)
+-----------------------------------
+* Added - Test edit button
 -----------------------------------
