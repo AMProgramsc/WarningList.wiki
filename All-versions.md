@@ -156,7 +156,12 @@ WarningList 0.6.1 Alpha id-29052021
 * Update - The loading screen has undergone some changes
 * Added - now you can set the background color, as well as change the font color.
 -----------------------------------
-WarningList 0.6.2 Alpha id-31052021(actual version)
+WarningList 0.6.2 Alpha id-31052021
 -----------------------------------
 * Added - Test edit button
+-----------------------------------
+WarningList 0.6.3 Alpha id-02062021(actual version)
+-----------------------------------
+* Added a picture with information
+* Added test for changing the color of the listbox element
 -----------------------------------
