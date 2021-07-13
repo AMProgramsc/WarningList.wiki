@@ -160,8 +160,16 @@ WarningList 0.6.2 Alpha id-31052021
 -----------------------------------
 * Added - Test edit button
 -----------------------------------
-WarningList 0.6.3 Alpha id-02062021(actual version)
+WarningList 0.6.3 Alpha id-02062021
 -----------------------------------
 * Added a picture with information
 * Added test for changing the color of the listbox element
+-----------------------------------
+WarningList 0.6.4 Alpha id-07062021
+-----------------------------------
+* Added font change
+-----------------------------------
+WarningList 0.6.5 Alpha id-09062021(actual version)
+-----------------------------------
+* Added palette
 -----------------------------------
