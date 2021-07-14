@@ -169,7 +169,14 @@ WarningList 0.6.4 Alpha id-07062021
 -----------------------------------
 * Added font change
 -----------------------------------
-WarningList 0.6.5 Alpha id-09062021(actual version)
+WarningList 0.6.5 Alpha id-09062021
 -----------------------------------
 * Added palette
+-----------------------------------
+WarningList 0.6.6 Alpha id-12062021(actual version)
+-----------------------------------
+* Fixed Now the edit button works correctly 
+* Fixed change the color of the listbox item 
+* Fixed change the font 
+* Fixed Advanced palette
 -----------------------------------
