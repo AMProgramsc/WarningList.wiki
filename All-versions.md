@@ -180,8 +180,14 @@ WarningList 0.6.6 Alpha id-12062021
 * Fixed change the font 
 * Fixed Advanced palette
 -----------------------------------
-WarningList 0.6.7 Alpha id-15062021(actual version)
+WarningList 0.6.7 Alpha id-15062021
 -----------------------------------
 * Added drag&drop for elements
 * Added reset button
+-----------------------------------
+WarningList 0.6.8 Alpha id-17062021(actual version)
+-----------------------------------
+* Updated totalresult
+* Added debug button
+* Added screen resolution in settings window
 -----------------------------------
