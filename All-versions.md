@@ -196,8 +196,12 @@ WarningList 0.6.9 Alpha id-20062021
 * Updated Settings menu
 * Added Project blanks
 -----------------------------------
-WarningList 0.7 Alpha id-23062021(actual version)
+WarningList 0.7 Alpha id-23062021
 -----------------------------------
 * Updated Settings 
 * Added Invisible function
+-----------------------------------
+WarningList 0.7.1 Alpha id-27062021(actual version)
+-----------------------------------
+* Added Localization in 5 languages of your choice
 -----------------------------------
