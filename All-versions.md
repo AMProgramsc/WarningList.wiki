@@ -191,8 +191,13 @@ WarningList 0.6.8 Alpha id-17062021
 * Added debug button
 * Added screen resolution in settings window
 -----------------------------------
-WarningList 0.6.9 Alpha id-20062021(actual version)
+WarningList 0.6.9 Alpha id-20062021
 -----------------------------------
 * Updated Settings menu
 * Added Project blanks
+-----------------------------------
+WarningList 0.7 Alpha id-23062021(actual version)
+-----------------------------------
+* Updated Settings 
+* Added Invisible function
 -----------------------------------
