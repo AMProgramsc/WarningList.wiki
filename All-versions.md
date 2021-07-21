@@ -201,7 +201,11 @@ WarningList 0.7 Alpha id-23062021
 * Updated Settings 
 * Added Invisible function
 -----------------------------------
-WarningList 0.7.1 Alpha id-27062021(actual version)
+WarningList 0.7.1 Alpha id-27062021
 -----------------------------------
 * Added Localization in 5 languages of your choice
+-----------------------------------
+WarningList 0.7.2 Alpha id-29062021(actual version)
+-----------------------------------
+* Added Education System Type Test
 -----------------------------------
