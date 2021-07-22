@@ -205,7 +205,11 @@ WarningList 0.7.1 Alpha id-27062021
 -----------------------------------
 * Added Localization in 5 languages of your choice
 -----------------------------------
-WarningList 0.7.2 Alpha id-29062021(actual version)
+WarningList 0.7.2 Alpha id-29062021
 -----------------------------------
 * Added Education System Type Test
+-----------------------------------
+WarningList 0.7.3 Alpha id-01072021(actual version)
+-----------------------------------
+* Education System Type full added
 -----------------------------------
