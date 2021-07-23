@@ -209,7 +209,12 @@ WarningList 0.7.2 Alpha id-29062021
 -----------------------------------
 * Added Education System Type Test
 -----------------------------------
-WarningList 0.7.3 Alpha id-01072021(actual version)
+WarningList 0.7.3 Alpha id-01072021
 -----------------------------------
 * Education System Type full added
+-----------------------------------
+WarningList 0.7.4 Alpha id-03072021(actual version)
+-----------------------------------
+* Fixed a bug with the layout of the translated text
+* Added Reset button in Settings
 -----------------------------------
