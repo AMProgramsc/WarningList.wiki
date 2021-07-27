@@ -213,8 +213,16 @@ WarningList 0.7.3 Alpha id-01072021
 -----------------------------------
 * Education System Type full added
 -----------------------------------
-WarningList 0.7.4 Alpha id-03072021(actual version)
+WarningList 0.7.4 Alpha id-03072021
 -----------------------------------
 * Fixed a bug with the layout of the translated text
 * Added Reset button in Settings
+-----------------------------------
+# Pre-Beta and Beta Versions
+* 0.7.6(Extended)
+* 0.8(Pre-release)
+-----------------------------------
+WarningList 0.7.6 Pre-Beta id-11072021(actual version)
+-----------------------------------
+* Added Save and Load functions
 -----------------------------------
