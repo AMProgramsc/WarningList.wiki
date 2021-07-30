@@ -222,7 +222,16 @@ WarningList 0.7.4 Alpha id-03072021
 * 0.7.6(Extended)
 * 0.8(Pre-release)
 -----------------------------------
-WarningList 0.7.6 Pre-Beta id-11072021(actual version)
+WarningList 0.7.6 Pre-Beta id-11072021
 -----------------------------------
 * Added Save and Load functions
+-----------------------------------
+WarningList 0.7.7 Pre-Beta id-14072021
+-----------------------------------
+* Fixed problems with saving and loading data
+-----------------------------------
+WarningList 0.7.8 Pre-Beta id-18072021(actual version)
+-----------------------------------
+* Added Czech language
+* Fixed minor bags
 -----------------------------------
