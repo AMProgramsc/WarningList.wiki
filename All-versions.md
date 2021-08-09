@@ -6,7 +6,16 @@ Here is a description of all versions Basic, Alpha Versions
 * 0.7.6(Extended)
 * 0.8(Pre-release)
 -----------------------------------
-WarningList 0.8 Beta id-23072021(actual version)
+WarningList 0.8.1 Beta id-27072021
+-----------------------------------
+* Fixed instruct image;
+* Fixed minor bags in Mainwindow;
+-----------------------------------
+WarningList 0.8.1 Beta id-27072021
+-----------------------------------
+* Added pressing buttons using the keyboard;
+-----------------------------------
+WarningList 0.8 Beta id-23072021
 -----------------------------------
 * Added icons for options MainWindow;
 * Added Finland,Bulgaria and Denmark languages;
