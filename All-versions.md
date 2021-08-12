@@ -6,7 +6,15 @@ Here is a description of all versions Basic, Alpha Versions
 * 0.7.6(Extended)
 * 0.8(Pre-release)
 -----------------------------------
-WarningList 0.8.1 Beta id-27072021
+WarningList 0.8.4 Beta id-05072021(actual version)
+-----------------------------------
+* Added Test2 Custom EST;
+-----------------------------------
+WarningList 0.8.3 Beta id-02072021
+-----------------------------------
+* Added Test Custom EST(Education System Type);
+-----------------------------------
+WarningList 0.8.2 Beta id-31072021
 -----------------------------------
 * Fixed instruct image;
 * Fixed minor bags in Mainwindow;
