@@ -6,7 +6,11 @@ Here is a description of all versions Basic, Alpha Versions
 * 0.7.6(Extended)
 * 0.8(Pre-release)
 -----------------------------------
-WarningList 0.8.4 Beta id-05072021(actual version)
+WarningList 0.8.5 Beta id-09072021(actual version)
+-----------------------------------
+* Custom EST full added;
+-----------------------------------
+WarningList 0.8.4 Beta id-05072021
 -----------------------------------
 * Added Test2 Custom EST;
 -----------------------------------
