@@ -5,8 +5,23 @@ Here is a description of all versions Basic, Alpha Versions
 # Pre-Beta and Beta Versions
 * 0.7.6(Extended)
 * 0.8(Pre-release)
+* 0.9(Pre-release2)
 -----------------------------------
-WarningList 0.8.5 Beta id-09072021(actual version)
+WarningList 0.8.8 Beta id-19072021(actual version)
+-----------------------------------
+* Added button type edit in Custom EST
+* Added Button content edit in Custom EST
+-----------------------------------
+WarningList 0.8.7 Beta id-14072021
+-----------------------------------
+* Added button color edit in Custom EST
+-----------------------------------
+WarningList 0.8.6 Beta id-12072021
+-----------------------------------
+* Fixed remove Custom EST button
+* Fixed type Combobox
+-----------------------------------
+WarningList 0.8.5 Beta id-09072021
 -----------------------------------
 * Custom EST full added;
 -----------------------------------
