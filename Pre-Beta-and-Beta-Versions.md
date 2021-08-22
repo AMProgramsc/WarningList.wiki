@@ -2,7 +2,11 @@
 * 0.8(Pre-release)
 * 0.9(Pre-release2)
 -----------------------------------
-WarningList 0.8.8 Beta id-19072021(actual version)
+WarningList 0.8.9 Beta id-21072021
+-----------------------------------
+* Added edit Custom EST button
+-----------------------------------
+WarningList 0.8.8 Beta id-19072021
 -----------------------------------
 * Added button type edit in Custom EST
 * Added Button content edit in Custom EST
