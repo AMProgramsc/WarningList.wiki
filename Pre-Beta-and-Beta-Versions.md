@@ -2,9 +2,13 @@
 * 0.8(Pre-release)
 * 0.9(Pre-release2)
 -----------------------------------
-WarningList 0.9.2 Beta id-28072021
+WarningList 0.9.4 Beta id-05092021
 -----------------------------------
 * Fixed code optimized
+* Fixed Custom EST
+-----------------------------------
+WarningList 0.9.2 Beta id-28072021
+-----------------------------------
 * Fixed minor bags in Custom EST and Reset button
 -----------------------------------
 WarningList 0.9 Beta id-23072021
