@@ -2,6 +2,10 @@
 * 0.8(Pre-release)
 * 0.9(Pre-release2)
 -----------------------------------
+WarningList 0.9.8 Beta id-16092021
+-----------------------------------
+* Fixed code optimized
+-----------------------------------
 WarningList 0.9.4 Beta id-05092021
 -----------------------------------
 * Fixed code optimized
